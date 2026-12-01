@@ -1,19 +1,19 @@
 [
   {
-    "key": "dbscreditcard",
+    "key": "standardcharterdcreditcard",
     "name": {
-      "en": "DBS Credit Card",
-      "zh": "DBS 信用卡"
+      "en": "Standard Charterd Credit Card",
+      "zh": "渣打信用卡"
     },
     "max": {
-      "en": "Max. $2,200 Rebate",
-      "zh": "高達$2,200獎賞"
+      "en": "Max. $2,000 CashBack",
+      "zh": "高達$2,000 現金回贈"
     },
     "rebateName": {
-      "en": "Samsung | DBS Credit Card Shopping Rewards",
-      "zh": "Samsung | DBS 購物激賞"
+      "en": "Samsung | Standard Card Credit Card CashBack",
+      "zh": "Samsung | 渣打信用卡限定優惠"
     },
-    "logo": "https://images.samsung.com/is/image/samsung/assets/hk/offer/estore-data/logo-dbs.png",
+    "logo": "https://images.samsung.com/is/image/samsung/assets/hk/offer/estore-data/logo-scb.png",
     "tiers": [
       {
         "max": 3000,
@@ -21,60 +21,20 @@
       },
       {
         "max": 6000,
-        "discount": 120
+        "discount": 0.04
       },
       {
         "max": 10000,
-        "discount": 300
-      },
-      {
-        "max": 15000,
-        "discount": 600
-      },
-      {
-        "max": 99999999,
-        "discount": 1000
-      }
-    ],
-    "maximum": 1000,
-    "fixedDiscount": {
-      "name": {
-        "en": "DBS Compass Visa via AliPayHK/ WeChat Pay 3% DBS$ rebate (Registration Required)<sup>‡</sup> up to",
-        "zh": "DBS Compass Visa 經 AliPayHK/ WeChat Pay 簽賬3% DBS$ 回贈  (須登記)<sup>‡</sup> 高達"
-      },
-      "value": 200
-    },
-    "priority": 1,
-    "isRecommended": true
-  },
-  {
-    "key": "welabdebitcard",
-    "name": {
-      "en": "WeLab Debit Card",
-      "zh": "WeLab 扣賬卡"
-    },
-    "max": {
-      "en": "Max. 5% Rebate",
-      "zh": "高達5%回贈"
-    },
-    "rebateName": {
-      "en": "Samsung | WeLab Bank Global Wallet Debit Card cashback",
-      "zh": "Samsung | WeLab Bank Global Wallet 現金回贈"
-    },
-    "logo": "https://images.samsung.com/is/image/samsung/assets/hk/offer/estore-data/welab.jpg",
-    "tiers": [
-      {
-        "max": 3000,
-        "discount": 0
-      },
-      {
-        "max": 99999999,
         "discount": 0.05
+      },
+      {
+        "max": 99999999,
+        "discount": 0.06
       }
     ],
     "maximum": 2000,
     "fixedDiscount": null,
-    "priority": 2,
+    "priority": 1,
     "isRecommended": true
   },
   {
